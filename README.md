@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rotating-status)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Status` `Presence` `Bot` `Code`
+`Discord` `discord.js` `Status` `Presence` `Bot` `Code`
 
 ## 🚀 Setup
 1. Copy the code into a `ready.js` file inside the `events` folder of your bot project
