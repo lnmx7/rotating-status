@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rotating-status)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Status` `Presence` `Bot` `Code`
 
 ## 🚀 Setup
