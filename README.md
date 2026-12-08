@@ -2,7 +2,7 @@
 
 > Discord.js code that cycles the bot's status through several messages (Playing / Watching / Listening) automatically, with optional random order and {members} / {servers} placeholders that become real numbers.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rotating-status)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/rotating-status)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Status` `Presence` `Bot` `Code`
@@ -37,6 +37,6 @@ See [`ready.js`](ready.js).
 كود Discord.js يبدّل حالة البوت بين عدة رسائل (Playing / Watching / Listening) تلقائياً، مع ترتيب عشوائي اختياري ومتغيرات {members} و{servers} تتحول لأرقام حقيقية.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/rotating-status/releases)
